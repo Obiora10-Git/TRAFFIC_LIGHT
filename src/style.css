@@ -160,6 +160,30 @@ button{
     pointer-events: none;
 }
 
+.black{
+    fill: #000000;
+}
+
+.invert_horizontal{
+
+    transform: rotateY(180deg);
+}
+.invert_vertical{
+
+    transform: rotateX(180deg)
+}
+
+.horizontal_arrows{
+    width: clamp(5rem, 6vw, 8rem);
+    height: clamp(5rem, 6vw, 8rem);
+}
+.vertical_arrows{
+width: clamp(5rem, 6.5vw, 8rem); 
+height: clamp(5rem, 6.5vw, 8rem); 
+vertical-align: middle; 
+overflow: hidden;
+}
+
 @media screen and (orientation: landscape) {
    #btn_box1{
     grid-template-columns: repeat(4, 1fr);
