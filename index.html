@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/style.css">
+    <title>Traffic Light App</title>
+</head>
+<body>
+    <div class="status">
+        <div class="status_message">
+            <div class="sub-message" id="esp_status">jg</div>
+        </div>
+        <div class="bluetooth_section">
+            <button id="bluetooth_btn">
+            <div class="specials_btn specials_btn_size">
+                <svg xmlns="http://www.w3.org/2000/svg" class="bluetooth_size" viewBox="0 0 24 24">
+                    <path d="M0 0h24v24H0z" fill="none" />
+                    <path fill="none" class="bluetooth_stroke" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 7l12 10l-6 5V2l6 5L5 17" />
+                </svg>
+            </div>
+            </button>
+        </div>
+    </div>
+    <div class="controls">
+        <div id="btn_box1" class="btn_box">
+        <div><button class="L_BTN btn_style"><span class=" btn_L btn"></span></button></div>
+        <div><button class=" R_BTN btn_style"><span class=" btn_R btn"></span></button></div>
+        <div><button class=" UP_BTN btn_style"><span class=" btn_UP btn"></span></button></div>
+        <div><button class=" DN_BTN btn_style"><span class=" btn_DN btn"></span></button></div>
+    </div>
+    <div id="btn_box2" class="btn_box">
+        <div id="col1" class="btn_col">
+            <div><button class="L_BTN btn_style"><span class=" btn_L btn"></span></button></div>
+        </div>
+        <div id="col2" class="btn_col">
+            <div><button class=" UP_BTN btn_style"><span class=" btn_UP btn col_btn_a"></span></button></div>
+            <div><button class=" DN_BTN btn_style"><span class=" btn_DN btn col_btn_b"></span></button></div>
+        </div>
+        <div id="col3" class="btn_col">
+            <div><button class=" R_BTN btn_style"><span class=" btn_R btn"></span></button></div>
+        </div>
+    </div>
+    </div>
+    
+    <script src="/index.js"></script>
+</body>
+</html>
