@@ -25,25 +25,31 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  function setupButton(selector, designSelector, letter) {
-    const designs = document.querySelectorAll(designSelector);
-    document.querySelectorAll(selector).forEach((btn, i) => {
-      btn.addEventListener("click", async () => {
-        if (busy || !characteristic) return;
-        busy = true;
-        designs[i].classList.add("btn-active");
+function setupButton(selector, designSelector, letter) {
+  const designs = document.querySelectorAll(designSelector);
+  document.querySelectorAll(selector).forEach((btn, i) => {
+    btn.addEventListener("click", async () => {
+      if (busy) return;
+      busy = true;
+      designs[i].classList.add("btn-active");
+
+      if (characteristic) {
         try {
           await characteristic.writeValue(new TextEncoder().encode(letter));
         } catch (error) {
           status.textContent = error.message;
         }
-        setTimeout(() => {
-          designs[i].classList.remove("btn-active");
-          busy = false;
-        }, 300);
-      });
+      } else {
+        status.textContent = "Not connected: command not sent";
+      }
+
+      setTimeout(() => {
+        designs[i].classList.remove("btn-active");
+        busy = false;
+      }, 300);
     });
-  }
+  });
+}
 
   setupButton(".L_BTN", ".btn_L", "L");
   setupButton(".R_BTN", ".btn_R", "R");
