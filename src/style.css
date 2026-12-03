@@ -11,6 +11,9 @@ body{
     grid-template-rows: auto 1fr;
     background-color:azure;
     gap: 1rem;
+    font-family: 'Inter';
+    font-size: clamp(1rem, 1.1rem + 0.5vw, 2rem);
+    font-weight: 700;
 }
 .controls{ min-height: 0; height: 100%; }
 
@@ -103,8 +106,8 @@ button{
 }
 
 .specials_btn_size{
-    width: 100%;
-    height: 100%;
+    width: clamp(3.5rem, 4vw + 1rem, 6rem);
+    height: clamp(3.5rem, 4vw + 1rem, 6rem);
 }
 
 #bluetooth_btn{
@@ -138,7 +141,7 @@ button{
     outline: 1px solid black;
     outline-offset: -1px;
     background-color: #ffffff;
-    width: 90%;
+    width: 80%;
     height: 100%;
     display: flex;
     flex-direction: row;
